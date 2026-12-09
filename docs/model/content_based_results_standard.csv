@@ -1,0 +1,4 @@
+,HitRate@10,Precision@10,MRR@10,users
+Random,0.0088,0.0009,0.0032,910.0
+Popularity,0.0121,0.0012,0.0023,910.0
+Content-based (TF-IDF),0.8242,0.0824,0.7326,910.0
